@@ -23,3 +23,8 @@ Currently looking for a role as a **software engineer** or as a **software / dat
 - **Web:** React · Node.js / Express · Bootstrap · REST APIs
 - **Data & ML:** PyTorch · Gymnasium · Stable-Baselines3 · scikit-learn · XGBoost · pandas · Jupyter
 - **Tools:** Git · Docker / Docker Compose · GitHub Actions · MySQL / MariaDB · Linux
+
+## Contact
+
+- LinkedIn: [Nicholas Guerra](https://www.linkedin.com/in/nicholas-guerra-42b8b3272/)
+- Email: [nicho.guerra04@gmail.com](mailto:nicho.guerra04@gmail.com)
