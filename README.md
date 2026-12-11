@@ -1,53 +1,25 @@
-## Systems profile
+# Hi, I'm Nicholas Guerra
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=not-guerra&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186563846%3Fv%3D4" alt="not-guerra hero visual" />
-</p>
+Computer Science and Engineering graduate from the **University of Bologna** (Cesena campus, 2026).
+I like building software end to end, from the database to the UI, and I'm especially interested in
+**reinforcement learning**, **data-driven engineering** and **motorsport** software (telemetry, race strategy, simulation).
 
-**Nicholas Guerra** · Product-minded developer
+Currently looking for a role as a **software engineer** or as a **software / data engineer in motorsport**.
 
-## Runtime notes
+## Featured projects
 
-<pre><code>ROLE        = Backend or systems engineer
-LOCATION    = remote
-PUBLIC_REPOS = 6
-COMMUNITY   = 1 followers</code></pre>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Multi-Agent RL for Cooperative UAV Navigation**](https://github.com/NoT-Guerra/Tesi_Implementazione_MAPPO_UAV) | Bachelor's thesis: from-scratch MAPPO for a drone fleet reaching a shared hangar, benchmarked against centralized PPO | Python, PyTorch, Gymnasium, Stable-Baselines3 |
+| [**Tracket Calorie**](https://github.com/NoT-Guerra/Tracket_calorie) | Full-stack calorie and nutrient tracker that models cooking method and condiments, with Open Food Facts search | React, Node.js, Express, MariaDB, Docker |
+| [**University Marketplace**](https://github.com/NoT-Guerra/Elaborato_Web) | Marketplace where students buy and sell books and PDF notes, with admin panel and CSRF-protected API | PHP, MySQL, Bootstrap, Docker |
+| [**Vehicle Rental Database**](https://github.com/NoT-Guerra/Elaborato-di-DataBase) | 19-table relational design for peer-to-peer vehicle rentals, analytical SQL queries and a PHP front end | MySQL, PHP, Docker |
+| [**Obesity Level Classification**](https://github.com/NoT-Guerra/NoT-Guerra-ProgettoDataIntensiveClassificazioneLivelliObesita) | ML pipeline with nested cross-validation, plus a leakage-free experiment using lifestyle features only | Python, scikit-learn, XGBoost |
+| [**Agro-Bot**](https://github.com/NoT-Guerra/OOP26-agro-bot) | 2D farm management game where you fly an agricultural drone | Java, OOP design patterns |
 
-Building useful things and learning in public.
+## Tech
 
-## Service toolkit
-
-<p><code>not-guerra@github:~$ toolbox --list</code></p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=not-guerra&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186563846%3Fv%3D4" alt="not-guerra stack visual" />
-</p>
-
-## System signals
-
-<table>
-<tr><td align="center"><b>6</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>243</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Reliable work
-
-- [Tesi_Implementazione_MAPPO_UAV](https://github.com/NoT-Guerra/Tesi_Implementazione_MAPPO_UAV) — TeX · 1 stars
-- [NoT-Guerra-ProgettoDataIntensiveClassificazioneLivelliObesita](https://github.com/NoT-Guerra/NoT-Guerra-ProgettoDataIntensiveClassificazioneLivelliObesita) — Jupyter Notebook · 1 stars
-- [OOP26-agro-bot](https://github.com/NoT-Guerra/OOP26-agro-bot) — Java · 1 stars
-- [Tracket_calorie](https://github.com/NoT-Guerra/Tracket_calorie) — JavaScript · 0 stars
-- [Elaborato_Web](https://github.com/NoT-Guerra/Elaborato_Web) — PHP · 0 stars
-- [Elaborato-di-DataBase](https://github.com/NoT-Guerra/Elaborato-di-DataBase) — PHP · 0 stars
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=not-guerra&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186563846%3Fv%3D4" alt="not-guerra heatmap visual" />
-</p>
-
-## Open a channel
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=not-guerra&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186563846%3Fv%3D4" alt="not-guerra social visual" />
-</p>
-
-<a href="https://github.com/not-guerra">GitHub</a>
-
-<p align="center"><sub>Nicholas Guerra · Backend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+- **Languages:** Java · Python · C · JavaScript · PHP · SQL
+- **Web:** React · Node.js / Express · Bootstrap · REST APIs
+- **Data & ML:** PyTorch · Gymnasium · Stable-Baselines3 · scikit-learn · XGBoost · pandas · Jupyter
+- **Tools:** Git · Docker / Docker Compose · GitHub Actions · MySQL / MariaDB · Linux
