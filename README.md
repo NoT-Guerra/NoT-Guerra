@@ -31,7 +31,6 @@ Currently looking for a role as a **software engineer** or as a **software / dat
 | [**Hate Speech Classifier**](https://github.com/NoT-Guerra/hate-speech-classifier) | Hate speech vs offensive language classification of tweets on the public Davidson et al. dataset | Python, scikit-learn |
 | [**Expense Tracker**](https://github.com/NoT-Guerra/expense-tracker-csv) | Local-first expense tracker: bank CSV import, rule-based categories, deduplication into SQLite, monthly reports | Python, SQLite, Typer |
 | [**daily-cli**](https://github.com/NoT-Guerra/daily-cli) | Terminal morning briefing (weather, calendar, tasks) built from pluggable providers | Python, Typer, Rich |
-| [**Voice Assistant**](https://github.com/NoT-Guerra/voice-assistant) | Voice assistant with speech-to-text, text-to-speech and an LLM for the answers | Python, ElevenLabs, Claude API |
 | [**Agro-Bot**](https://github.com/NoT-Guerra/OOP26-agro-bot) | 2D farm management game where you fly an agricultural drone | Java, Swing, OOP design patterns |
 
 ## Tech
